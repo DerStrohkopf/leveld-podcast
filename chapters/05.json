@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Einstieg"
+  },
+  {
+   "startTime": 17.0,
+   "title": "Motivation"
+  },
+  {
+   "startTime": 85.19,
+   "title": "Netzwerke und Gegenseitigkeit"
+  },
+  {
+   "startTime": 119.87,
+   "title": "Empathie und aktives Zuhören"
+  },
+  {
+   "startTime": 159.27,
+   "title": "Vertrauen und offene Bedenken"
+  },
+  {
+   "startTime": 189.09,
+   "title": "Commitment"
+  },
+  {
+   "startTime": 216.29,
+   "title": "Zusammenfassung"
+  }
+ ]
+}

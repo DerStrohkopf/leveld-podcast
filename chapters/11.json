@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Einstieg"
+  },
+  {
+   "startTime": 16.67,
+   "title": "Am Projekterfolg ausrichten"
+  },
+  {
+   "startTime": 54.14,
+   "title": "Magisches Dreieck"
+  },
+  {
+   "startTime": 96.79,
+   "title": "Gesunde Arbeitsumgebung und SMART"
+  },
+  {
+   "startTime": 127.78,
+   "title": "Projektmarketing"
+  },
+  {
+   "startTime": 155.08,
+   "title": "Effektivität und Effizienz"
+  },
+  {
+   "startTime": 199.02,
+   "title": "Zusammenfassung"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Einstieg"
+  },
+  {
+   "startTime": 13.55,
+   "title": "Make or Buy und Anfragen"
+  },
+  {
+   "startTime": 55.68,
+   "title": "Lieferanten auswählen"
+  },
+  {
+   "startTime": 83.14,
+   "title": "Vertragsarten"
+  },
+  {
+   "startTime": 116.36,
+   "title": "Verträge überwachen und Abnahme"
+  },
+  {
+   "startTime": 149.36,
+   "title": "Zusammenfassung"
+  }
+ ]
+}

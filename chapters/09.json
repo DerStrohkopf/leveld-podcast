@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Einstieg"
+  },
+  {
+   "startTime": 14.98,
+   "title": "Moderation"
+  },
+  {
+   "startTime": 49.97,
+   "title": "Konzeptionelles Denken"
+  },
+  {
+   "startTime": 97.56,
+   "title": "Analytische Techniken"
+  },
+  {
+   "startTime": 130.96,
+   "title": "Kreativität"
+  },
+  {
+   "startTime": 174.15,
+   "title": "Big Picture und Systemdenken"
+  },
+  {
+   "startTime": 198.95,
+   "title": "Zusammenfassung"
+  }
+ ]
+}

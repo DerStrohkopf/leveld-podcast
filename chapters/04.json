@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Einstieg"
+  },
+  {
+   "startTime": 13.81,
+   "title": "Ethik und Moral"
+  },
+  {
+   "startTime": 55.61,
+   "title": "Drei Säulen der Nachhaltigkeit"
+  },
+  {
+   "startTime": 93.48,
+   "title": "Zuverlässigkeit und Verantwortung"
+  },
+  {
+   "startTime": 130.38,
+   "title": "Widerspruchsfrei handeln"
+  },
+  {
+   "startTime": 156.3,
+   "title": "Vertrauen durch Verlässlichkeit"
+  },
+  {
+   "startTime": 189.2,
+   "title": "Zusammenfassung"
+  }
+ ]
+}

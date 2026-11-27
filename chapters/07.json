@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Einstieg"
+  },
+  {
+   "startTime": 15.65,
+   "title": "Team und Scrum-Rollen"
+  },
+  {
+   "startTime": 72.57,
+   "title": "Zusammenarbeit im Team"
+  },
+  {
+   "startTime": 125.54,
+   "title": "Teamentwicklung"
+  },
+  {
+   "startTime": 176.89,
+   "title": "Delegieren und Feedback"
+  },
+  {
+   "startTime": 220.89,
+   "title": "Fehlerkultur"
+  },
+  {
+   "startTime": 253.11,
+   "title": "Zusammenfassung"
+  }
+ ]
+}

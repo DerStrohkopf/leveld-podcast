@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Einstieg"
+  },
+  {
+   "startTime": 12.88,
+   "title": "Eigeninitiative"
+  },
+  {
+   "startTime": 42.07,
+   "title": "Ownership und Vorbild"
+  },
+  {
+   "startTime": 66.35,
+   "title": "Führungsstile, Coaching, Mentoring"
+  },
+  {
+   "startTime": 119.51,
+   "title": "Macht und laterale Führung"
+  },
+  {
+   "startTime": 167.8,
+   "title": "Entscheiden"
+  },
+  {
+   "startTime": 207.19,
+   "title": "Zusammenfassung"
+  }
+ ]
+}

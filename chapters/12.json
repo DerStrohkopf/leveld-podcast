@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Einstieg"
+  },
+  {
+   "startTime": 12.19,
+   "title": "Qualität und Qualitätsansätze"
+  },
+  {
+   "startTime": 56.02,
+   "title": "Sichern und Lenken"
+  },
+  {
+   "startTime": 78.35,
+   "title": "Kreislauf und Zehnerregel"
+  },
+  {
+   "startTime": 122.41,
+   "title": "Verifizieren und Validieren"
+  },
+  {
+   "startTime": 162.62,
+   "title": "Fertig-Kriterien und Prävention"
+  },
+  {
+   "startTime": 204.16,
+   "title": "Zusammenfassung"
+  }
+ ]
+}

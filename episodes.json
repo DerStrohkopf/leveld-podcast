@@ -1,0 +1,921 @@
+{
+ "voice": {
+  "id": "com.apple.siri.natural.Martin",
+  "name": "Stimme 1",
+  "lang": "de-DE",
+  "q": 2
+ },
+ "rate": 0.5,
+ "built": "2026-11-27T14:35:36",
+ "episodes": [
+  {
+   "n": 1,
+   "title": "01 · Compliance, Standards und Regularien",
+   "sub": "Kompetenzelement 4.3.3 · 6 Abschnitte und Zusammenfassung",
+   "file": "01-compliance-standards-und-regularien.m4a",
+   "ce": "4.3.3",
+   "hooks": [
+    [
+     "Recht und Datenschutz",
+     "Datenschutz schützt den Menschen – Datensicherheit schützt die Daten."
+    ],
+    [
+     "Sicherheit, Gesundheit, Umwelt",
+     "SGU: Gefährdung erkennen – bewerten – schützen."
+    ],
+    [
+     "Compliance",
+     "Compliance = Regeln kennen · einhalten · nachweisen."
+    ],
+    [
+     "Agenda 2030 und Unternehmensverantwortung",
+     "17 Ziele bis 2030 – ein UN-Aktionsplan, kein ISO-Standard."
+    ],
+    [
+     "Standards und Normen",
+     "Falle: „IPMA“ ist die Organisation – ihr Standard heißt ICB4 (3 × P)."
+    ],
+    [
+     "Kompetenz der Organisation",
+     "Vergleichen → lernen → verbessern."
+    ]
+   ],
+   "bytes": 2930897,
+   "sha": "b889364994",
+   "duration": 358.8,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 48.62,
+     "title": "Recht und Datenschutz"
+    },
+    {
+     "t": 107.3,
+     "title": "Sicherheit, Gesundheit, Umwelt"
+    },
+    {
+     "t": 148.8,
+     "title": "Compliance"
+    },
+    {
+     "t": 183.61,
+     "title": "Agenda 2030 und Unternehmensverantwortung"
+    },
+    {
+     "t": 234.01,
+     "title": "Standards und Normen"
+    },
+    {
+     "t": 280.87,
+     "title": "Kompetenz der Organisation"
+    },
+    {
+     "t": 322.33,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "02 · Kultur und Werte",
+   "sub": "Kompetenzelement 4.3.5 · 3 Abschnitte und Zusammenfassung",
+   "file": "02-kultur-und-werte.m4a",
+   "ce": "4.3.5",
+   "hooks": [
+    [
+     "Gesellschaft und Ethik-Kodex",
+     "Ethik-Kodex = V-K-I: Verantwortung · Kompetenz · Integrität – nicht „Integration“!"
+    ],
+    [
+     "Formelle Kultur und Agiles Manifest",
+     "Agiles Manifest: Links steht der Mensch bzw. das Ergebnis, rechts das Papier."
+    ],
+    [
+     "Informelle Kultur",
+     "Eisberg: oben das Formelle (Leitbild, Organigramm), unter Wasser das Informelle."
+    ]
+   ],
+   "bytes": 1651166,
+   "sha": "564450e22e",
+   "duration": 202.6,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 14.48,
+     "title": "Gesellschaft und Ethik-Kodex"
+    },
+    {
+     "t": 67.85,
+     "title": "Formelle Kultur und Agiles Manifest"
+    },
+    {
+     "t": 127.5,
+     "title": "Informelle Kultur"
+    },
+    {
+     "t": 169.31,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "03 · Selbstreflexion und Selbstmanagement",
+   "sub": "Kompetenzelement 4.4.1 · 5 Abschnitte und Zusammenfassung",
+   "file": "03-selbstreflexion-und-selbstmanagement.m4a",
+   "ce": "4.4.1",
+   "hooks": [
+    [
+     "Spiegel und Lenkrad",
+     "Reflexion = Spiegel (erkennen) · Management = Lenkrad (steuern)."
+    ],
+    [
+     "Stärken und Schwächen",
+     "S + W = innen · O + T = außen."
+    ],
+    [
+     "Ziele und Eisenhower",
+     "Wichtig schlägt dringend – Q2 ist dein Zukunftsfeld."
+    ],
+    [
+     "Arbeit organisieren",
+     "ALPEN: 60 % planen, 40 % Puffer."
+    ],
+    [
+     "Lernen und Zertifizierung",
+     "Von D nach A wächst die Komplexität."
+    ]
+   ],
+   "bytes": 2289995,
+   "sha": "a97145b108",
+   "duration": 282.9,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 18.07,
+     "title": "Spiegel und Lenkrad"
+    },
+    {
+     "t": 69.97,
+     "title": "Stärken und Schwächen"
+    },
+    {
+     "t": 109.76,
+     "title": "Ziele und Eisenhower"
+    },
+    {
+     "t": 157.59,
+     "title": "Arbeit organisieren"
+    },
+    {
+     "t": 209.77,
+     "title": "Lernen und Zertifizierung"
+    },
+    {
+     "t": 250.85,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "04 · Persönliche Integrität und Verlässlichkeit",
+   "sub": "Kompetenzelement 4.4.2 · 5 Abschnitte und Zusammenfassung",
+   "file": "04-persoenliche-integritaet-und-verlaesslichkeit.m4a",
+   "ce": "4.4.2",
+   "hooks": [
+    [
+     "Ethik und Moral",
+     "Ethik denkt nach – Moral wird gelebt."
+    ],
+    [
+     "Drei Säulen der Nachhaltigkeit",
+     "Ö-Ö-S. Baum pflanzen = Ökologie; „Integration“ ist keine Säule."
+    ],
+    [
+     "Zuverlässigkeit und Verantwortung",
+     "Zuverlässig = können + (fast) fehlerfrei."
+    ],
+    [
+     "Widerspruchsfrei handeln",
+     "Sag, was du tust – und tu, was du sagst."
+    ],
+    [
+     "Vertrauen durch Verlässlichkeit",
+     "Vorschuss = Vertrauen auf Kredit."
+    ]
+   ],
+   "bytes": 1729128,
+   "sha": "fe382dcab0",
+   "duration": 215.5,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 13.81,
+     "title": "Ethik und Moral"
+    },
+    {
+     "t": 55.61,
+     "title": "Drei Säulen der Nachhaltigkeit"
+    },
+    {
+     "t": 93.48,
+     "title": "Zuverlässigkeit und Verantwortung"
+    },
+    {
+     "t": 130.38,
+     "title": "Widerspruchsfrei handeln"
+    },
+    {
+     "t": 156.3,
+     "title": "Vertrauen durch Verlässlichkeit"
+    },
+    {
+     "t": 189.2,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "05 · Beziehungen und Engagement",
+   "sub": "Kompetenzelement 4.4.4 · 5 Abschnitte und Zusammenfassung",
+   "file": "05-beziehungen-und-engagement.m4a",
+   "ce": "4.4.4",
+   "hooks": [
+    [
+     "Motivation",
+     "Deci & Ryan = A-K-E. Öffentliche Anerkennung ist extrinsisch!"
+    ],
+    [
+     "Netzwerke und Gegenseitigkeit",
+     "Wer gibt, dem wird gegeben – und wer zurückhält, bekommt Zurückhaltung."
+    ],
+    [
+     "Empathie und aktives Zuhören",
+     "Inhalt spiegeln + Gefühl spiegeln."
+    ],
+    [
+     "Vertrauen und offene Bedenken",
+     "Vertrauen braucht: offen · sicher · vertraulich · verbindlich · zugänglich."
+    ],
+    [
+     "Commitment",
+     "Commitment = Wollen + Binden + Dranbleiben."
+    ]
+   ],
+   "bytes": 1989476,
+   "sha": "264022857e",
+   "duration": 244.5,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 17.0,
+     "title": "Motivation"
+    },
+    {
+     "t": 85.19,
+     "title": "Netzwerke und Gegenseitigkeit"
+    },
+    {
+     "t": 119.87,
+     "title": "Empathie und aktives Zuhören"
+    },
+    {
+     "t": 159.27,
+     "title": "Vertrauen und offene Bedenken"
+    },
+    {
+     "t": 189.09,
+     "title": "Commitment"
+    },
+    {
+     "t": 216.29,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "06 · Führung",
+   "sub": "Kompetenzelement 4.4.5 · 5 Abschnitte und Zusammenfassung",
+   "file": "06-fuehrung.m4a",
+   "ce": "4.4.5",
+   "hooks": [
+    [
+     "Eigeninitiative",
+     "Nicht warten – starten."
+    ],
+    [
+     "Ownership und Vorbild",
+     "Ownership heißt: „Das ist mein Ergebnis.“"
+    ],
+    [
+     "Führungsstile, Coaching, Mentoring",
+     "Situativ T-S-P-D: vom Anweisen zum Loslassen. Coach fragt – Mentor erzählt."
+    ],
+    [
+     "Macht und laterale Führung",
+     "Identifikationsmacht = Ausstrahlung und Vorbild – nicht das Weisungsrecht."
+    ],
+    [
+     "Entscheiden",
+     "Entscheiden heißt auch überprüfen – und nur der PO bricht den Sprint ab."
+    ]
+   ],
+   "bytes": 1910863,
+   "sha": "ea84004e2e",
+   "duration": 238.1,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 12.88,
+     "title": "Eigeninitiative"
+    },
+    {
+     "t": 42.07,
+     "title": "Ownership und Vorbild"
+    },
+    {
+     "t": 66.35,
+     "title": "Führungsstile, Coaching, Mentoring"
+    },
+    {
+     "t": 119.51,
+     "title": "Macht und laterale Führung"
+    },
+    {
+     "t": 167.8,
+     "title": "Entscheiden"
+    },
+    {
+     "t": 207.19,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "07 · Teamarbeit",
+   "sub": "Kompetenzelement 4.4.6 · 5 Abschnitte und Zusammenfassung",
+   "file": "07-teamarbeit.m4a",
+   "ce": "4.4.6",
+   "hooks": [
+    [
+     "Team und Scrum-Rollen",
+     "Scrum 3-5-3: 3 Verantwortlichkeiten · 5 Events · 3 Artefakte."
+    ],
+    [
+     "Zusammenarbeit im Team",
+     "Gruppe denkt gleich · faulenzt · zockt. Scrum-Werte: C-F-O-R-M."
+    ],
+    [
+     "Teamentwicklung",
+     "Form – Storm – Norm – Perform – Adjourn."
+    ],
+    [
+     "Delegieren und Feedback",
+     "AKV muss deckungsgleich sein. Feedback nach SBI: Situation · Behavior · Impact."
+    ],
+    [
+     "Fehlerkultur",
+     "Frag „Was?“ und „Warum?“ – nie „Wer war's?“"
+    ]
+   ],
+   "bytes": 2361615,
+   "sha": "655afe2109",
+   "duration": 289.7,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 15.65,
+     "title": "Team und Scrum-Rollen"
+    },
+    {
+     "t": 72.57,
+     "title": "Zusammenarbeit im Team"
+    },
+    {
+     "t": 125.54,
+     "title": "Teamentwicklung"
+    },
+    {
+     "t": 176.89,
+     "title": "Delegieren und Feedback"
+    },
+    {
+     "t": 220.89,
+     "title": "Fehlerkultur"
+    },
+    {
+     "t": 253.11,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "08 · Konflikte und Krisen",
+   "sub": "Kompetenzelement 4.4.7 · 4 Abschnitte und Zusammenfassung",
+   "file": "08-konflikte-und-krisen.m4a",
+   "ce": "4.4.7",
+   "hooks": [
+    [
+     "Konflikt und Krise",
+     "Konflikt = Reibung · Krise = die Existenz steht auf der Kippe."
+    ],
+    [
+     "Konfliktarten",
+     "Unterschiedliche Schätzungen = Beurteilungskonflikt, kein Wertekonflikt."
+    ],
+    [
+     "Konflikte lösen",
+     "Unterschreiben gehört zur Vereinbarung, nicht zu den Optionen. Glasl: 3 × 3 Stufen abwärts."
+    ],
+    [
+     "Aus Konflikten lernen",
+     "Jeder Konflikt ist ein Lehrer – wenn man ihn auswertet."
+    ]
+   ],
+   "bytes": 1704736,
+   "sha": "ae98cd1c21",
+   "duration": 211.4,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 13.74,
+     "title": "Konflikt und Krise"
+    },
+    {
+     "t": 48.58,
+     "title": "Konfliktarten"
+    },
+    {
+     "t": 100.18,
+     "title": "Konflikte lösen"
+    },
+    {
+     "t": 154.81,
+     "title": "Aus Konflikten lernen"
+    },
+    {
+     "t": 182.44,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "09 · Vielseitigkeit",
+   "sub": "Kompetenzelement 4.4.8 · 5 Abschnitte und Zusammenfassung",
+   "file": "09-vielseitigkeit.m4a",
+   "ce": "4.4.8",
+   "hooks": [
+    [
+     "Moderation",
+     "Karten sammeln · Punkte gewichten · Blitzlicht zum Schluss."
+    ],
+    [
+     "Konzeptionelles Denken",
+     "Fischgräte mit 6 M – erst weit denken (divergent), dann eng (konvergent)."
+    ],
+    [
+     "Analytische Techniken",
+     "Z-A-S-B: erst Ziel, dann zerlegen, zusammensetzen, bewerten."
+    ],
+    [
+     "Kreativität",
+     "P-I-I-V: vorbereiten · brüten · Aha! · prüfen."
+    ],
+    [
+     "Big Picture und Systemdenken",
+     "Big Picture = Landkarte, keine Wegbeschreibung."
+    ]
+   ],
+   "bytes": 1858035,
+   "sha": "4dc40e3c07",
+   "duration": 228.9,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 14.98,
+     "title": "Moderation"
+    },
+    {
+     "t": 49.97,
+     "title": "Konzeptionelles Denken"
+    },
+    {
+     "t": 97.56,
+     "title": "Analytische Techniken"
+    },
+    {
+     "t": 130.96,
+     "title": "Kreativität"
+    },
+    {
+     "t": 174.15,
+     "title": "Big Picture und Systemdenken"
+    },
+    {
+     "t": 198.95,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "10 · Verhandlungen",
+   "sub": "Kompetenzelement 4.4.9 · 5 Abschnitte und Zusammenfassung",
+   "file": "10-verhandlungen.m4a",
+   "ce": "4.4.9",
+   "hooks": [
+    [
+     "Wo verhandelt wird",
+     "Verhandelt wird überall – nicht nur mit Lieferanten."
+    ],
+    [
+     "Plan B und Optionen",
+     "Mein Plan B entscheidet, wann ich „Nein“ sage."
+    ],
+    [
+     "Harvard-Konzept",
+     "M-I-O-K: Menschen · Interessen · Optionen · Kriterien."
+    ],
+    [
+     "Ablauf und Einigung",
+     "Was nicht protokolliert ist, ist nicht vereinbart."
+    ],
+    [
+     "Win-win und Folgeaufträge",
+     "Win-win vergrößert den Kuchen – der Kompromiss teilt ihn."
+    ]
+   ],
+   "bytes": 1839676,
+   "sha": "c66e0a6191",
+   "duration": 226.4,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 17.33,
+     "title": "Wo verhandelt wird"
+    },
+    {
+     "t": 45.91,
+     "title": "Plan B und Optionen"
+    },
+    {
+     "t": 88.77,
+     "title": "Harvard-Konzept"
+    },
+    {
+     "t": 136.88,
+     "title": "Ablauf und Einigung"
+    },
+    {
+     "t": 161.95,
+     "title": "Win-win und Folgeaufträge"
+    },
+    {
+     "t": 196.95,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "11 · Ergebnisorientierung",
+   "sub": "Kompetenzelement 4.4.10 · 5 Abschnitte und Zusammenfassung",
+   "file": "11-ergebnisorientierung.m4a",
+   "ce": "4.4.10",
+   "hooks": [
+    [
+     "Am Projekterfolg ausrichten",
+     "Artefakt ↔ Commitment: Produktziel · Sprintziel · Done."
+    ],
+    [
+     "Magisches Dreieck",
+     "Klassisch ist der Umfang fix – agil ist er variabel."
+    ],
+    [
+     "Gesunde Arbeitsumgebung und SMART",
+     "SMARTe Ziele in einer gesunden Umgebung."
+    ],
+    [
+     "Projektmarketing",
+     "Tue Gutes und rede darüber – vom Kick-off bis zum Abschluss."
+    ],
+    [
+     "Effektivität und Effizienz",
+     "Effektiv = Ziel getroffen · effizient = sparsam getroffen."
+    ]
+   ],
+   "bytes": 1866090,
+   "sha": "eadbdab780",
+   "duration": 229.7,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 16.67,
+     "title": "Am Projekterfolg ausrichten"
+    },
+    {
+     "t": 54.14,
+     "title": "Magisches Dreieck"
+    },
+    {
+     "t": 96.79,
+     "title": "Gesunde Arbeitsumgebung und SMART"
+    },
+    {
+     "t": 127.78,
+     "title": "Projektmarketing"
+    },
+    {
+     "t": 155.08,
+     "title": "Effektivität und Effizienz"
+    },
+    {
+     "t": 199.02,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "12 · Qualität",
+   "sub": "Kompetenzelement 4.5.6 · 5 Abschnitte und Zusammenfassung",
+   "file": "12-qualitaet.m4a",
+   "ce": "4.5.6",
+   "hooks": [
+    [
+     "Qualität und Qualitätsansätze",
+     "Ready = rein in den Sprint. TQM = Qualität ist Sache aller."
+    ],
+    [
+     "Sichern und Lenken",
+     "Sichern = vorher · Lenken = nachher."
+    ],
+    [
+     "Kreislauf und Zehnerregel",
+     "PDCA dreht sich immer weiter – je früher der Fehler, desto billiger."
+    ],
+    [
+     "Verifizieren und Validieren",
+     "Verifizieren = nach Plan · Validieren = nach Nutzen."
+    ],
+    [
+     "Fertig-Kriterien und Prävention",
+     "Umsatzziele gehören nie in die DoD."
+    ]
+   ],
+   "bytes": 1897141,
+   "sha": "e161288eb7",
+   "duration": 233.3,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 12.19,
+     "title": "Qualität und Qualitätsansätze"
+    },
+    {
+     "t": 56.02,
+     "title": "Sichern und Lenken"
+    },
+    {
+     "t": 78.35,
+     "title": "Kreislauf und Zehnerregel"
+    },
+    {
+     "t": 122.41,
+     "title": "Verifizieren und Validieren"
+    },
+    {
+     "t": 162.62,
+     "title": "Fertig-Kriterien und Prävention"
+    },
+    {
+     "t": 204.16,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "13 · Beschaffung",
+   "sub": "Kompetenzelement 4.5.9 · 4 Abschnitte und Zusammenfassung",
+   "file": "13-beschaffung.m4a",
+   "ce": "4.5.9",
+   "hooks": [
+    [
+     "Make or Buy und Anfragen",
+     "I → P → Q: Die Anfrage wird immer konkreter."
+    ],
+    [
+     "Lieferanten auswählen",
+     "Gewichten statt nur den Preis vergleichen."
+    ],
+    [
+     "Vertragsarten",
+     "Werk = Erfolg · Dienst = Bemühen."
+    ],
+    [
+     "Verträge überwachen und Abnahme",
+     "Nach der Abnahme trägt der Auftraggeber das Risiko."
+    ]
+   ],
+   "bytes": 1435185,
+   "sha": "b97653c3e5",
+   "duration": 177.0,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 13.55,
+     "title": "Make or Buy und Anfragen"
+    },
+    {
+     "t": 55.68,
+     "title": "Lieferanten auswählen"
+    },
+    {
+     "t": 83.14,
+     "title": "Vertragsarten"
+    },
+    {
+     "t": 116.36,
+     "title": "Verträge überwachen und Abnahme"
+    },
+    {
+     "t": 149.36,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "14 · Change und Transformation",
+   "sub": "Kompetenzelement 4.5.13 · 4 Abschnitte und Zusammenfassung",
+   "file": "14-change-und-transformation.m4a",
+   "ce": "4.5.13",
+   "hooks": [
+    [
+     "Widerstand und Veränderungskurve",
+     "Erst runter ins Tal, dann wieder hoch."
+    ],
+    [
+     "Änderung und Veränderung",
+     "Änderung = am Projekt · Veränderung = bei den Menschen."
+    ],
+    [
+     "Veränderungsstrategie",
+     "Kotter: Ohne Dringlichkeit keine Bewegung."
+    ],
+    [
+     "Umsetzung nach Lewin",
+     "Lewin: auftauen · bewegen · einfrieren."
+    ]
+   ],
+   "bytes": 1733114,
+   "sha": "79d73e1196",
+   "duration": 213.5,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 15.67,
+     "title": "Widerstand und Veränderungskurve"
+    },
+    {
+     "t": 58.22,
+     "title": "Änderung und Veränderung"
+    },
+    {
+     "t": 97.52,
+     "title": "Veränderungsstrategie"
+    },
+    {
+     "t": 131.21,
+     "title": "Umsetzung nach Lewin"
+    },
+    {
+     "t": 177.64,
+     "title": "Zusammenfassung"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "Bonus · Alle Merkhilfen auf einen Blick",
+   "sub": "Die Zusammenfassungen aller 14 Themen am Stück",
+   "file": "15-bonus-alle-merkhilfen.m4a",
+   "ce": "",
+   "hooks": [],
+   "bytes": 3041478,
+   "sha": "5cabc7bc33",
+   "duration": 377.3,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Einstieg"
+    },
+    {
+     "t": 12.6,
+     "title": "Compliance, Standards und Regularien"
+    },
+    {
+     "t": 45.54,
+     "title": "Kultur und Werte"
+    },
+    {
+     "t": 73.1,
+     "title": "Selbstreflexion und Selbstmanagement"
+    },
+    {
+     "t": 100.32,
+     "title": "Persönliche Integrität und Verlässlichkeit"
+    },
+    {
+     "t": 122.84,
+     "title": "Beziehungen und Engagement"
+    },
+    {
+     "t": 147.67,
+     "title": "Führung"
+    },
+    {
+     "t": 173.6,
+     "title": "Teamarbeit"
+    },
+    {
+     "t": 205.17,
+     "title": "Konflikte und Krisen"
+    },
+    {
+     "t": 229.75,
+     "title": "Vielseitigkeit"
+    },
+    {
+     "t": 255.66,
+     "title": "Verhandlungen"
+    },
+    {
+     "t": 280.0,
+     "title": "Ergebnisorientierung"
+    },
+    {
+     "t": 306.73,
+     "title": "Qualität"
+    },
+    {
+     "t": 331.3,
+     "title": "Beschaffung"
+    },
+    {
+     "t": 353.18,
+     "title": "Change und Transformation"
+    }
+   ]
+  }
+ ]
+}

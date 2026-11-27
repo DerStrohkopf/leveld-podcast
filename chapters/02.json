@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Einstieg"
+  },
+  {
+   "startTime": 14.48,
+   "title": "Gesellschaft und Ethik-Kodex"
+  },
+  {
+   "startTime": 67.85,
+   "title": "Formelle Kultur und Agiles Manifest"
+  },
+  {
+   "startTime": 127.5,
+   "title": "Informelle Kultur"
+  },
+  {
+   "startTime": 169.31,
+   "title": "Zusammenfassung"
+  }
+ ]
+}

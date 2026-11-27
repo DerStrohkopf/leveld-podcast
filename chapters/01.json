@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Einstieg"
+  },
+  {
+   "startTime": 48.62,
+   "title": "Recht und Datenschutz"
+  },
+  {
+   "startTime": 107.3,
+   "title": "Sicherheit, Gesundheit, Umwelt"
+  },
+  {
+   "startTime": 148.8,
+   "title": "Compliance"
+  },
+  {
+   "startTime": 183.61,
+   "title": "Agenda 2030 und Unternehmensverantwortung"
+  },
+  {
+   "startTime": 234.01,
+   "title": "Standards und Normen"
+  },
+  {
+   "startTime": 280.87,
+   "title": "Kompetenz der Organisation"
+  },
+  {
+   "startTime": 322.33,
+   "title": "Zusammenfassung"
+  }
+ ]
+}

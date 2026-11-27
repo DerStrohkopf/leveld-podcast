@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Einstieg"
+  },
+  {
+   "startTime": 15.67,
+   "title": "Widerstand und Veränderungskurve"
+  },
+  {
+   "startTime": 58.22,
+   "title": "Änderung und Veränderung"
+  },
+  {
+   "startTime": 97.52,
+   "title": "Veränderungsstrategie"
+  },
+  {
+   "startTime": 131.21,
+   "title": "Umsetzung nach Lewin"
+  },
+  {
+   "startTime": 177.64,
+   "title": "Zusammenfassung"
+  }
+ ]
+}
