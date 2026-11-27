@@ -1,12 +1,12 @@
 {
- "voice": {
-  "id": "com.apple.siri.natural.Martin",
-  "name": "Stimme 1",
-  "lang": "de-DE",
-  "q": 2
+ "engine": {
+  "engine": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "style": "warm, calm and clear, like a friendly lecturer explaining to a learner; natural, unhurried pace; English technical terms in natural English",
+  "label": "Google Gemini TTS, Stimme Charon"
  },
- "rate": 0.5,
- "built": "2026-11-27T14:35:36",
+ "built": "2026-11-27T15:59:49",
  "episodes": [
   {
    "n": 1,
@@ -40,40 +40,41 @@
      "Vergleichen → lernen → verbessern."
     ]
    ],
-   "bytes": 2930897,
-   "sha": "b889364994",
-   "duration": 358.8,
+   "bounds": "10/10",
+   "bytes": 3008218,
+   "sha": "c11c313da0",
+   "duration": 368.7,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 48.62,
+     "t": 56.44,
      "title": "Recht und Datenschutz"
     },
     {
-     "t": 107.3,
+     "t": 121.37,
      "title": "Sicherheit, Gesundheit, Umwelt"
     },
     {
-     "t": 148.8,
+     "t": 163.42,
      "title": "Compliance"
     },
     {
-     "t": 183.61,
+     "t": 198.64,
      "title": "Agenda 2030 und Unternehmensverantwortung"
     },
     {
-     "t": 234.01,
+     "t": 246.39,
      "title": "Standards und Normen"
     },
     {
-     "t": 280.87,
+     "t": 290.77,
      "title": "Kompetenz der Organisation"
     },
     {
-     "t": 322.33,
+     "t": 330.53,
      "title": "Zusammenfassung"
     }
    ]
@@ -98,28 +99,29 @@
      "Eisberg: oben das Formelle (Leitbild, Organigramm), unter Wasser das Informelle."
     ]
    ],
-   "bytes": 1651166,
-   "sha": "564450e22e",
-   "duration": 202.6,
+   "bounds": "6/6",
+   "bytes": 1821598,
+   "sha": "1fd3882787",
+   "duration": 223.2,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 14.48,
+     "t": 15.83,
      "title": "Gesellschaft und Ethik-Kodex"
     },
     {
-     "t": 67.85,
+     "t": 73.17,
      "title": "Formelle Kultur und Agiles Manifest"
     },
     {
-     "t": 127.5,
+     "t": 135.34,
      "title": "Informelle Kultur"
     },
     {
-     "t": 169.31,
+     "t": 187.56,
      "title": "Zusammenfassung"
     }
    ]
@@ -152,36 +154,37 @@
      "Von D nach A wächst die Komplexität."
     ]
    ],
-   "bytes": 2289995,
-   "sha": "a97145b108",
-   "duration": 282.9,
+   "bounds": "9/9",
+   "bytes": 2375131,
+   "sha": "48bdf4bdaa",
+   "duration": 292.9,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 18.07,
+     "t": 18.45,
      "title": "Spiegel und Lenkrad"
     },
     {
-     "t": 69.97,
+     "t": 72.83,
      "title": "Stärken und Schwächen"
     },
     {
-     "t": 109.76,
+     "t": 111.35,
      "title": "Ziele und Eisenhower"
     },
     {
-     "t": 157.59,
+     "t": 162.48,
      "title": "Arbeit organisieren"
     },
     {
-     "t": 209.77,
+     "t": 217.01,
      "title": "Lernen und Zertifizierung"
     },
     {
-     "t": 250.85,
+     "t": 258.56,
      "title": "Zusammenfassung"
     }
    ]
@@ -214,36 +217,37 @@
      "Vorschuss = Vertrauen auf Kredit."
     ]
    ],
-   "bytes": 1729128,
-   "sha": "fe382dcab0",
-   "duration": 215.5,
+   "bounds": "9/9",
+   "bytes": 1680377,
+   "sha": "15e334904d",
+   "duration": 208.5,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 13.81,
+     "t": 17.04,
      "title": "Ethik und Moral"
     },
     {
-     "t": 55.61,
+     "t": 53.17,
      "title": "Drei Säulen der Nachhaltigkeit"
     },
     {
-     "t": 93.48,
+     "t": 91.21,
      "title": "Zuverlässigkeit und Verantwortung"
     },
     {
-     "t": 130.38,
+     "t": 126.76,
      "title": "Widerspruchsfrei handeln"
     },
     {
-     "t": 156.3,
+     "t": 151.68,
      "title": "Vertrauen durch Verlässlichkeit"
     },
     {
-     "t": 189.2,
+     "t": 181.82,
      "title": "Zusammenfassung"
     }
    ]
@@ -276,36 +280,37 @@
      "Commitment = Wollen + Binden + Dranbleiben."
     ]
    ],
-   "bytes": 1989476,
-   "sha": "264022857e",
-   "duration": 244.5,
+   "bounds": "8/8",
+   "bytes": 2111014,
+   "sha": "48cdb323de",
+   "duration": 259.6,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 17.0,
+     "t": 16.57,
      "title": "Motivation"
     },
     {
-     "t": 85.19,
+     "t": 89.87,
      "title": "Netzwerke und Gegenseitigkeit"
     },
     {
-     "t": 119.87,
+     "t": 125.81,
      "title": "Empathie und aktives Zuhören"
     },
     {
-     "t": 159.27,
+     "t": 168.69,
      "title": "Vertrauen und offene Bedenken"
     },
     {
-     "t": 189.09,
+     "t": 199.62,
      "title": "Commitment"
     },
     {
-     "t": 216.29,
+     "t": 229.1,
      "title": "Zusammenfassung"
     }
    ]
@@ -338,36 +343,37 @@
      "Entscheiden heißt auch überprüfen – und nur der PO bricht den Sprint ab."
     ]
    ],
-   "bytes": 1910863,
-   "sha": "ea84004e2e",
-   "duration": 238.1,
+   "bounds": "9/9",
+   "bytes": 1970106,
+   "sha": "9bd07af42a",
+   "duration": 245.1,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 12.88,
+     "t": 13.42,
      "title": "Eigeninitiative"
     },
     {
-     "t": 42.07,
+     "t": 42.35,
      "title": "Ownership und Vorbild"
     },
     {
-     "t": 66.35,
+     "t": 66.71,
      "title": "Führungsstile, Coaching, Mentoring"
     },
     {
-     "t": 119.51,
+     "t": 122.76,
      "title": "Macht und laterale Führung"
     },
     {
-     "t": 167.8,
+     "t": 171.84,
      "title": "Entscheiden"
     },
     {
-     "t": 207.19,
+     "t": 212.32,
      "title": "Zusammenfassung"
     }
    ]
@@ -400,36 +406,37 @@
      "Frag „Was?“ und „Warum?“ – nie „Wer war's?“"
     ]
    ],
-   "bytes": 2361615,
-   "sha": "655afe2109",
-   "duration": 289.7,
+   "bounds": "8/8",
+   "bytes": 2483455,
+   "sha": "cc5f171f39",
+   "duration": 305.1,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 15.65,
+     "t": 17.63,
      "title": "Team und Scrum-Rollen"
     },
     {
-     "t": 72.57,
+     "t": 80.16,
      "title": "Zusammenarbeit im Team"
     },
     {
-     "t": 125.54,
+     "t": 134.6,
      "title": "Teamentwicklung"
     },
     {
-     "t": 176.89,
+     "t": 187.18,
      "title": "Delegieren und Feedback"
     },
     {
-     "t": 220.89,
+     "t": 233.34,
      "title": "Fehlerkultur"
     },
     {
-     "t": 253.11,
+     "t": 264.6,
      "title": "Zusammenfassung"
     }
    ]
@@ -458,32 +465,33 @@
      "Jeder Konflikt ist ein Lehrer – wenn man ihn auswertet."
     ]
    ],
-   "bytes": 1704736,
-   "sha": "ae98cd1c21",
-   "duration": 211.4,
+   "bounds": "8/8",
+   "bytes": 1711217,
+   "sha": "5ba0820280",
+   "duration": 211.8,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 13.74,
+     "t": 14.36,
      "title": "Konflikt und Krise"
     },
     {
-     "t": 48.58,
+     "t": 49.51,
      "title": "Konfliktarten"
     },
     {
-     "t": 100.18,
+     "t": 98.69,
      "title": "Konflikte lösen"
     },
     {
-     "t": 154.81,
+     "t": 154.76,
      "title": "Aus Konflikten lernen"
     },
     {
-     "t": 182.44,
+     "t": 182.37,
      "title": "Zusammenfassung"
     }
    ]
@@ -516,36 +524,37 @@
      "Big Picture = Landkarte, keine Wegbeschreibung."
     ]
    ],
-   "bytes": 1858035,
-   "sha": "4dc40e3c07",
-   "duration": 228.9,
+   "bounds": "8/8",
+   "bytes": 1928509,
+   "sha": "5c4752891e",
+   "duration": 237.2,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 14.98,
+     "t": 15.35,
      "title": "Moderation"
     },
     {
-     "t": 49.97,
+     "t": 53.69,
      "title": "Konzeptionelles Denken"
     },
     {
-     "t": 97.56,
+     "t": 103.62,
      "title": "Analytische Techniken"
     },
     {
-     "t": 130.96,
+     "t": 131.93,
      "title": "Kreativität"
     },
     {
-     "t": 174.15,
+     "t": 181.92,
      "title": "Big Picture und Systemdenken"
     },
     {
-     "t": 198.95,
+     "t": 204.86,
      "title": "Zusammenfassung"
     }
    ]
@@ -578,36 +587,37 @@
      "Win-win vergrößert den Kuchen – der Kompromiss teilt ihn."
     ]
    ],
-   "bytes": 1839676,
-   "sha": "c66e0a6191",
-   "duration": 226.4,
+   "bounds": "8/8",
+   "bytes": 1967608,
+   "sha": "5e12244753",
+   "duration": 241.6,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 17.33,
+     "t": 18.87,
      "title": "Wo verhandelt wird"
     },
     {
-     "t": 45.91,
+     "t": 46.85,
      "title": "Plan B und Optionen"
     },
     {
-     "t": 88.77,
+     "t": 89.82,
      "title": "Harvard-Konzept"
     },
     {
-     "t": 136.88,
+     "t": 138.92,
      "title": "Ablauf und Einigung"
     },
     {
-     "t": 161.95,
+     "t": 166.57,
      "title": "Win-win und Folgeaufträge"
     },
     {
-     "t": 196.95,
+     "t": 205.14,
      "title": "Zusammenfassung"
     }
    ]
@@ -640,36 +650,37 @@
      "Effektiv = Ziel getroffen · effizient = sparsam getroffen."
     ]
    ],
-   "bytes": 1866090,
-   "sha": "eadbdab780",
-   "duration": 229.7,
+   "bounds": "8/8",
+   "bytes": 1861949,
+   "sha": "4eff2658d7",
+   "duration": 229.5,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 16.67,
+     "t": 18.08,
      "title": "Am Projekterfolg ausrichten"
     },
     {
-     "t": 54.14,
+     "t": 54.34,
      "title": "Magisches Dreieck"
     },
     {
-     "t": 96.79,
+     "t": 98.59,
      "title": "Gesunde Arbeitsumgebung und SMART"
     },
     {
-     "t": 127.78,
+     "t": 127.8,
      "title": "Projektmarketing"
     },
     {
-     "t": 155.08,
+     "t": 154.69,
      "title": "Effektivität und Effizienz"
     },
     {
-     "t": 199.02,
+     "t": 199.27,
      "title": "Zusammenfassung"
     }
    ]
@@ -702,36 +713,37 @@
      "Umsatzziele gehören nie in die DoD."
     ]
    ],
-   "bytes": 1897141,
-   "sha": "e161288eb7",
-   "duration": 233.3,
+   "bounds": "8/8",
+   "bytes": 2070854,
+   "sha": "d44b95802c",
+   "duration": 254.1,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 12.19,
+     "t": 12.87,
      "title": "Qualität und Qualitätsansätze"
     },
     {
-     "t": 56.02,
+     "t": 63.0,
      "title": "Sichern und Lenken"
     },
     {
-     "t": 78.35,
+     "t": 87.67,
      "title": "Kreislauf und Zehnerregel"
     },
     {
-     "t": 122.41,
+     "t": 132.52,
      "title": "Verifizieren und Validieren"
     },
     {
-     "t": 162.62,
+     "t": 172.59,
      "title": "Fertig-Kriterien und Prävention"
     },
     {
-     "t": 204.16,
+     "t": 223.14,
      "title": "Zusammenfassung"
     }
    ]
@@ -760,32 +772,33 @@
      "Nach der Abnahme trägt der Auftraggeber das Risiko."
     ]
    ],
-   "bytes": 1435185,
-   "sha": "b97653c3e5",
-   "duration": 177.0,
+   "bounds": "7/7",
+   "bytes": 1492380,
+   "sha": "519360054f",
+   "duration": 184.0,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 13.55,
+     "t": 14.19,
      "title": "Make or Buy und Anfragen"
     },
     {
-     "t": 55.68,
+     "t": 58.67,
      "title": "Lieferanten auswählen"
     },
     {
-     "t": 83.14,
+     "t": 85.74,
      "title": "Vertragsarten"
     },
     {
-     "t": 116.36,
+     "t": 117.47,
      "title": "Verträge überwachen und Abnahme"
     },
     {
-     "t": 149.36,
+     "t": 153.31,
      "title": "Zusammenfassung"
     }
    ]
@@ -814,32 +827,33 @@
      "Lewin: auftauen · bewegen · einfrieren."
     ]
    ],
-   "bytes": 1733114,
-   "sha": "79d73e1196",
-   "duration": 213.5,
+   "bounds": "7/7",
+   "bytes": 1741393,
+   "sha": "ec86011d4c",
+   "duration": 213.9,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 15.67,
+     "t": 16.79,
      "title": "Widerstand und Veränderungskurve"
     },
     {
-     "t": 58.22,
+     "t": 63.11,
      "title": "Änderung und Veränderung"
     },
     {
-     "t": 97.52,
+     "t": 101.52,
      "title": "Veränderungsstrategie"
     },
     {
-     "t": 131.21,
+     "t": 134.35,
      "title": "Umsetzung nach Lewin"
     },
     {
-     "t": 177.64,
+     "t": 180.02,
      "title": "Zusammenfassung"
     }
    ]
@@ -851,68 +865,69 @@
    "file": "15-bonus-alle-merkhilfen.m4a",
    "ce": "",
    "hooks": [],
-   "bytes": 3041478,
-   "sha": "5cabc7bc33",
-   "duration": 377.3,
+   "bounds": "16/16",
+   "bytes": 3037768,
+   "sha": "d1394ac3bd",
+   "duration": 376.3,
    "chapters": [
     {
      "t": 0.0,
      "title": "Einstieg"
     },
     {
-     "t": 12.6,
+     "t": 12.31,
      "title": "Compliance, Standards und Regularien"
     },
     {
-     "t": 45.54,
+     "t": 46.32,
      "title": "Kultur und Werte"
     },
     {
-     "t": 73.1,
+     "t": 72.76,
      "title": "Selbstreflexion und Selbstmanagement"
     },
     {
-     "t": 100.32,
+     "t": 99.2,
      "title": "Persönliche Integrität und Verlässlichkeit"
     },
     {
-     "t": 122.84,
+     "t": 121.47,
      "title": "Beziehungen und Engagement"
     },
     {
-     "t": 147.67,
+     "t": 148.39,
      "title": "Führung"
     },
     {
-     "t": 173.6,
+     "t": 174.27,
      "title": "Teamarbeit"
     },
     {
-     "t": 205.17,
+     "t": 204.22,
      "title": "Konflikte und Krisen"
     },
     {
-     "t": 229.75,
+     "t": 227.9,
      "title": "Vielseitigkeit"
     },
     {
-     "t": 255.66,
+     "t": 253.64,
      "title": "Verhandlungen"
     },
     {
-     "t": 280.0,
+     "t": 278.57,
      "title": "Ergebnisorientierung"
     },
     {
-     "t": 306.73,
+     "t": 304.68,
      "title": "Qualität"
     },
     {
-     "t": 331.3,
+     "t": 330.22,
      "title": "Beschaffung"
     },
     {
-     "t": 353.18,
+     "t": 351.96,
      "title": "Change und Transformation"
     }
    ]
